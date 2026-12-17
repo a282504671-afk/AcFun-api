@@ -1,0 +1,6 @@
+{
+    "private":  true,
+    "description":  "AcFun dedicated parser API built on the bili-parse-v2 foundation",
+    "name":  "AcFun-api",
+    "version":  "1.0.0"
+}
